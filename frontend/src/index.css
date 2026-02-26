@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 1. Deep Black Background */
+body {
+  margin: 0;
+  background-color: #050505; /* Solid dark black */
+  color: white;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* 2. Floating Red Bubble Animation */
+@keyframes float {
+  0% { transform: translateY(110vh) scale(0.5); opacity: 0; }
+  50% { opacity: 0.4; }
+  100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+}
+
+.bubble {
+  position: absolute;
+  bottom: -100px;
+  background: radial-gradient(circle, rgba(220, 38, 38, 0.4) 0%, rgba(0,0,0,0) 70%);
+  border-radius: 50%;
+  animation: float 15s infinite ease-in;
+  z-index: 0;
+  pointer-events: none;
+}

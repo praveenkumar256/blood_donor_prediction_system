@@ -1,0 +1,9 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+joblib
+mysql-connector-python
+flask-mail
+twilio
